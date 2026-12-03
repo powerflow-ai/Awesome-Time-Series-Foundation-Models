@@ -52,7 +52,7 @@
 
 ## Benchmarks&Datasets
 
-- [2026/11]**Simons-Pretrain**(https://huggingface.co/datasets/abel-lab/Simons-Pretrain)
+- [2026/11]**Simons-Pretrain**[[resource](https://huggingface.co/datasets/abel-lab/Simons-Pretrain)]
 
 - [2026/11]**LiveHouse‑TS: An Open‑world Living Benchmark for Time Series Foundation Models**[[paper](https://arxiv.org/abs/2608.17299)] [[code](https://huggingface.co/spaces/CityMindDev/LiveHouse‑TS)] 
 
