@@ -1,3 +1,130 @@
+## Model details
+
+## Chronos
+**文献**： Chronos: Learning the Language of Time Series
+**时间**： 2024.03.12
+**解决什么问题**： 对数值进行缩放和量化，借助语言模型框架解决而非专门设计框架
+
+**核心方法与贡献**： 先以历史绝对值均值缩放，保持零值语义；将缩放值均匀**量化到[-15,15]上的4,094个数值bin**，加PAD/EOS构成4,096词表。T5框架，以分类交叉熵预测未来token；推理自回归抽样、反量化和逆缩放形成未来轨迹。TSMixup随机组合至多3条经缩放的增强序列，KernelSynth随机加/乘组合核函数后从高斯过程采样
+
+**预训练数据**： 收集55个数据集：13个仅训练、15个训练兼域内评测、27个仅零样本评测。训练使用其中28个、约890K单变量序列/84B观测token；能源源含Electricity、太阳能和风场等。实际训练池为10M TSMixup增强（真实数据占1/3）与1M KernelSynth合成序列，按9:1抽样
+
+**训练方式**：从随机初始化训练，而非主要依赖语言预训练权重。4096词表交叉熵，context512、训练预测64、有效batch256，200k步AdamW、weight_decay0.01、初始lr1e-3线性降至0，8×A100 40GB、TF32
+
+**模型规格**：论文T5规格20M/46M/200M/710M 
+
+**预测能力**：单变量；自回归预测
+
+
+
+## Chronos-2
+**文献**： Chronos-2: From Univariate to Universal Forecasting
+**时间**： 2025.10.17
+**解决什么问题**： 解决Chronos只能处理单变量
+
+**核心方法与贡献**： Chronos-2是**残差MLP把输入patch变为token，而非采用词表分桶**；T5编码器框架，非因果双向时间注意力，遮住未来目标变量，交替执行时间轴attention与组内跨序列group attention；同一group可放多个目标、历史协变量和已知未来协变量。输入经历史统计量标准化和arcsinh变换，再加入相对时间索引、观测mask并切成连续patch；残差MLP输出多个未来patch的21个分位数。
+
+**预训练数据**： Chronos/GIFT-Eval来源的实值单变量数据，例如Electricity、Solar、Wind Farms、London Smart Meters、Buildings-900K，以及气象、交通、网页和云运维数据。多变量/协变量任务全部由合成构造提供
+
+**训练方式**：多分位数pinball loss训练；协变量提供条件而不作为预测监督；先训练context2048，再后训练扩大至8192
+
+**模型规格**：120M；根据官方代码config: 12层隐藏层，768隐藏维度，12个注意力头
+
+**预测能力**：支持多变量，输出21个分位数；直接多步预测
+
+
+
+## TimesFM-3
+**文献**： A zero-shot foundation model for multivariate forecasting
+**时间**： 2026.08.31
+**解决什么问题**： 解决timesfm单变量和自回归预测问题
+
+**核心方法与贡献**： **残差MLP把输入patch变为token，而非采用词表分桶**；transformer解码器，因果时间注意力；也有变量间注意力，RevIN归一化，**未来已知协变量**也采用因果注意力，**通过lookahead拼接后续已知的未来已知协变量**，输出9个分位数
+
+**预训练数据**： 超过1万亿真实及合成时间点；来源包括GIFT-Eval Pretrain、Wikipedia、Google Trends（根据官方模型卡介绍）
+
+**训练方式**：采用CPM训练
+
+**模型规格**：330M；根据官方模型卡：20层，隐藏维度1280，16个注意力头
+
+**预测能力**：支持多变量，输出9个分位数；直接多步预测
+
+
+
+## Lag-Llama
+**文献**： Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecastin
+**时间**： 2023.10.12
+**解决什么问题**： 研究一个能够直接预测未见数据、并利用有限历史进行适配的通用概率预测模型。
+
+**核心方法与贡献**： 目标变量拼接**时滞信息**，线性变换为token，transformer解码器，因果注意力，输出概率分布预测，S-t分布的位置、尺度、自由度参数，跨数据集泛化效果好
+
+**预训练数据**： 27个数据集，涵盖能源、交通、经济、自然、空气质量、云服务。其中20个预训练，7个留作未见数据集用于评测；预训练部分7965条序列，共352Mtoken
+
+**训练方式**：从随机初始化训练，batch=256、lr=10⁻⁴、验证集早停 patience=50 epochs；随机搜索100组超参数。单张 Tesla P100、12GB显存
+
+**模型规格**：2.45M,8层，9个注意力头，隐藏层维度144
+
+**预测能力**：单变量，输出S-t概率分布；自回归预测
+
+
+
+## Moirai
+**文献**： Moirai：Unified Training of Universal Time Series Forecasting Transformers
+**时间**： 2024.02.04
+**解决什么问题**： 传统模型难以处理不同采样频率、不同数量变量、不同分布数据的问题
+
+**核心方法与贡献**： 使用8、16、32、64、128 五种patch长度，依据频率选择，让一个patch的时间跨度尽可能稳定；对于多变量处理，将各变量的patch转换的token平展拼接为一个token序列，使用RoPE表示时间位置，**使用注意力偏置（“是否同变量类型”注意力偏置）区分变量类型，组合输出四种分布的组合（ Student-t、负二项的连续扩展、对数正态和低方差正态分布**），使用**masked encoder Transformer**架构，预测位置用同一个可学习mask向量替代，输出分布参数
+
+**预训练数据**： 使用 LOTSA数据集；27.65B观测值，9个领域，包括能源、交通、气候、云运维、网页、销售、自然、经济金融、医疗。能源领域包含 **30 个数据集，占观测量约 59.17%**。
+
+**训练方式**：混合分布 NLL 为训练目标；预测部分占窗口的 15%–50%。训练最大总序列长度为 512 个 token；随机抽取变量子集，也会组合同一子数据集中的单变量序列；训练变量数最多采样到 128；Small 训练 100k 步，Base/Large 训练 1M 步；batch size 256，使用序列打包AdamW：lr=1e−3、weight decay=0.1、β₁=0.9、β₂=0.98；前 10k 步线性 warmup，之后余弦退火；使用 A100 40GB、TF32
+
+**模型规格**：Small：14M，6层，隐藏维384，6头；Base：91M，12层，隐藏维768，12头；Large：311M，24层，隐藏维1024，16头。
+
+**预测能力**：多变量，输出组合分布参数，直接多步预测
+
+
+
+## Moirai-MoE
+**文献**： Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts
+**时间**： 2024.10.14
+**解决什么问题**： 人工选择一个固定的patch大小来适应频率过于粗糙，同一频率存在不同模式、不同频率间可能存在相同模式
+
+**核心方法与贡献**： 固定16个时间点为一个patch，使用MOE,共32各专家，每个token激活2个，利用预训练Moirai的中间表示进行Kmeans聚类（对应专家数，32类），用聚类中心确定新token选择的专家和权重；transformer解码器架构，因果注意力，自回归生成
+
+**预训练数据**： 使用 LOTSA数据集
+
+**训练方式**：混合分布 NLL 为训练目标；Small / Base 分别训练 50,000 / 250,000 步；batch size 1,024；16×A100 40GB；bfloat16。AdamW：学习率 1e-3、weight decay 0.1、β₁=0.9、β₂=0.98；前 10,000 步线性 warmup，之后余弦退火
+
+**模型规格**：Small 总参数量为 117M，每 token 激活约 11M 参数，包含 6层，隐藏维度为 384，每个专家的 FFN 维度为 512；Base 总参数量为 935M，每 token 激活约 86M 参数，包含 12层，隐藏维度为 768，每个专家的 FFN 维度为 1024；两者均在每层设置 32个专家，每个 token 激活其中2个
+
+**预测能力**：多变量，输出组合分布参数，自回归预测
+
+
+
+## Moirai2
+**文献**： Moirai 2.0: When Less Is More for Time Series Forecasting
+**时间**： 2025.11.12
+**解决什么问题**： 减小模型尺寸，改为分位数预测，和单变量预测
+
+**核心方法与贡献**： 没有不同频率单独设计，固定patch16，解码器transformer架构，因果注意力，直接多步生成
+
+**预训练数据**： 3600 万条序列、2950 亿个观测值。包括：① GIFT-Eval Pretrain：约 325 万条、2300 亿观测；② GIFT-Eval TrainTest 的训练划分：约 14.4 万条；③ Chronos-Mixup：3000 万条、630 亿观测；④ KernelSynth：100 万条、约 10.2 亿观测；⑤ Salesforce 内部 CloudOps：约 215 万条、14.8 亿观测。观测数采用逐变量计数口径。
+
+**训练方式**：quantile loss，100k steps，batch=256，AdamW，lr=1e−3，weight decay=0.1，β=(0.9,0.98)；前 10k 步线性 warmup，之后余弦退火，使用 bf16
+
+**模型规格**：论文比较Moirai2： Small **11.4M**、Base 87.1M、Large 305M。公开 Small 配置为 6 层、hidden size=384、FFN=1024、patch=16、每次预测 4 个 patch； **论文报告Small 模型表现最好**
+
+**预测能力**：单变量，输出9个分位数，直接多步预测
+
+
+
+
+
+
+
+
+
 ## Surveys and Position Papers
 
 - [2026/11] **Time-series foundation models for energy infrastructure: Evidence and requirements for digital-twin-grade integration**. [[paper](https://doi.org/10.1016/j.egyai.2026.100959)] 
