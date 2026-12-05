@@ -166,7 +166,7 @@
 
 - [2025/11] **Assessing Time Series Foundation Models for Probabilistic Electricity Price Forecasting: Toward a Unified Benchmark**. [[paper](https://www.mdpi.com/1996-1073/18/23/6269)] [[code](https://github.com/MarchesiGabriele/PEPF_bench)]
 
- - [2025/06] **Can Time-Series Foundation Models Perform Building Energy Management Tasks?**. [[paper](https://www.cambridge.org/core/journals/data-centric-engineering/article/can-timeseries-foundation-models-perform-building-energy-management-tasks/096002E7274837503C57EA28FA563D61)] [[code](https://github.com/nesl/TSFM_Building)]
+- [2025/06] **Can Time-Series Foundation Models Perform Building Energy Management Tasks?**. [[paper](https://www.cambridge.org/core/journals/data-centric-engineering/article/can-timeseries-foundation-models-perform-building-energy-management-tasks/096002E7274837503C57EA28FA563D61)] [[code](https://github.com/nesl/TSFM_Building)]
 
 - [2025/06] **Benchmarking Pre-Trained Time Series Models for Electricity Price Forecasting**. [[paper](https://arxiv.org/html/2506.08113v1)]
 
