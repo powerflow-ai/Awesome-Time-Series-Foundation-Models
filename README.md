@@ -199,7 +199,7 @@
 
 ### General Forecasting Benchmarks
 
-- [2026/08]**LiveHouse-TS: An Open‑world Living Benchmark for Time Series Foundation Models**[[paper](https://arxiv.org/abs/2608.17299)] [[resource](https://huggingface.co/spaces/CityMindDev/LiveHouse‑TS)]
+- [2026/08]**LiveHouse-TS: An Open‑world Living Benchmark for Time Series Foundation Models**[[paper](https://arxiv.org/abs/2608.17299)] [[resource(论文提供，但暂不可用)](https://huggingface.co/spaces/CityMindDev/LiveHouse‑TS)]
 
 - [2026/03] **QuitoBench: A High-Quality Open Time Series Forecasting Benchmark**. [[paper](https://arxiv.org/abs/2603.26017)] [[code](https://github.com/alipay/quito)] [[resource](https://huggingface.co/datasets/hq-bench/quitobench)] 
 
@@ -211,13 +211,13 @@
 
 - [2024/10] **TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting**[[paper](https://arxiv.org/abs/2410.11802)] [[code](https://github.com/decisionintelligence/TSFM-Bench)] [[resource](https://drive.google.com/file/d/1ZrDotV98JWCSfMaQ94XXd6vh0g27GIrB/view)]
 
-- [2024/10] **GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation**.  [[paper](https://arxiv.org/html/2410.10393v2)] [[code](https://github.com/SalesforceAIResearch/gift-eval)] [[resource](https://huggingface.co/spaces/Salesforce/GIFT-Eval)] 
+- [2024/10] **GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation**.  [[paper](https://arxiv.org/html/2410.10393v2)] [[code](https://github.com/SalesforceAIResearch/gift-eval)] [[resource](https://huggingface.co/datasets/Salesforce/GiftEval)] 
 
 
 
 ### Energy Agent Benchmarks
 
-- [2026/07] **SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets**. [[paper](https://arxiv.org/abs/2607.08681)] [[code](https://github.com/yxu-dev/SolarChain-Eval)]
+- [2026/07] **SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets**. [[paper](https://arxiv.org/abs/2607.08681)] [[code](https://github.com/yxu-dev/SolarChain-Eval)] [[resource](https://huggingface.co/datasets/ThomasXu/solarchain-eval)] 
 
 - [2026/06] **PowerAgentBench-SS: A Benchmark for Agentic AI in Power System Steady-State Studies**. [[paper](https://arxiv.org/abs/2606.18789)] [[code](https://github.com/Power-Agent/PowerAgentBench)]
 
@@ -245,9 +245,11 @@
 
 - [2025/07] **skew40**. [[resource](https://huggingface.co/datasets/GilpinLab/skew40)] 
 
+- [2024/10] **GiftEvalPretrain** [[resource](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)] 
+
 - [2024/09] **Time-300B**. [[resource](https://huggingface.co/datasets/Maple728/Time-300B)]
 
-- [2024/07] **Chronos Datasets**. [[resource](https://huggingface.co/datasets/autogluon/chronos_datasets?utm_source=chatgpt.com)]
+- [2024/07] **Chronos Datasets**. [[resource](https://huggingface.co/datasets/autogluon/chronos_datasets)]
 
 - [2024/06] **UTSD**. [[resource](https://huggingface.co/datasets/thuml/UTSD)]  
 
@@ -402,5 +404,3 @@
 
 
  
-
-
