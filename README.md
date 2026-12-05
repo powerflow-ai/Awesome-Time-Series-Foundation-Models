@@ -152,7 +152,7 @@
 
 - [2026/11]**How Seasonal Reference Choice Changes the Apparent Gains of Chronos Models in Electricity Load Forecasting**[[paper](https://arxiv.org/abs/2611.29653)]
 
-- [2026/08] **Foundation models for electricity price forecasting and battery arbitrage: Can they replace market-specific forecasting models?**. [[paper](https://arxiv.org/pdf/2609.00089)]
+- [2026/08] **Foundation models for electricity price forecasting and battery arbitrage: Can they replace market-specific forecasting models?**. [[paper](https://arxiv.org/abs/2609.00089)]
 
 - [2026/07] **Evaluating Time Series Foundation Models for Electricity Price Forecasting: Contamination Risk, Distributional Shifts, and Covariate Dependence**. [[paper](https://arxiv.org/abs/2607.02623)]
 
@@ -160,7 +160,7 @@
   
 - [2026/04] **Assessing the Performance-Efficiency Trade-off of Foundation Models in Probabilistic Electricity Price Forecasting**. [[paper](https://arxiv.org/abs/2604.14739)]
 
-- [2026/03] **Probabilistic Forecasting for Building Energy Systems using Time-Series Foundation Models**. [[paper](https://www.merl.com/publications/docs/TR2026-030.pdf)]
+- [2026/03] **Probabilistic Forecasting for Building Energy Systems using Time-Series Foundation Models**. [[paper](https://arxiv.org/abs/2506.00630)]
 
 - [2026/02] **Assessing Electricity Demand Forecasting with Exogenous Data in Time Series Foundation Models**. [[paper](https://arxiv.org/abs/2602.05390)]
 
@@ -187,33 +187,32 @@
 
 ### Energy Forecasting Benchmarks
 
-- [2026/11] **EnergyBench: a live, gate-aligned benchmark of day-ahead forecasts for European power markets**. [[paper](https://arxiv.org/abs/2611.07784)] [[code](https://github.com/ujohn33/foretec-energy-bench)]
+- [2026/11] **EnergyBench: a live, gate-aligned benchmark of day-ahead forecasts for European power markets**. [[paper](https://arxiv.org/abs/2611.07784)] [[code](https://github.com/ujohn33/foretec-energy-bench)] [[resource](https://huggingface.co/datasets/ujohn33/foretec-energy-bench)]
 
-- [2026/08] **A survey and benchmark for household electricity forecasting: From statistical to foundation models**. [[paper](https://research.tue.nl/p/en/research-outputs/a-survey-and-benchmark-for-household-electricity-forecasting-from)] [[code](https://github.com/dcdube/Forecast-Models-Evaluation)]
+- [2026/08] **A survey and benchmark for household electricity forecasting: From statistical to foundation models**. [[paper](https://research.tue.nl/p/en/research-outputs/a-survey-and-benchmark-for-household-electricity-forecasting-from)] [[code](https://github.com/dcdube/Forecast-Models-Evaluation)] [[resource](https://github.com/dcdube/Forecast-Models-Evaluation#datasets)]
 
-- [2026/06] **India Solar Benchmark**. [[resource](https://huggingface.co/datasets/Narendersingh007/india-solar-benchmark-dataset)]
+- [2026/06] **Energy Scenario Evaluation Dataset and Benchmark (Energy-EVA)**. [[code](https://github.com/antgroup/Energy-EVA)] [[resource](https://github.com/antgroup/Energy-EVA#dataset-description)] 
 
-- [2026/06] **Energy Scenario Evaluation Dataset and Benchmark (Energy-EVA)**. [[code](https://github.com/antgroup/Energy-EVA)] [[resource](https://github.com/antgroup/Energy-EVA)]
-
-- [2026/04] **FETS Benchmark: Foundation Models Enable Scalable and Generalizable Energy Time Series Forecasting**. [[paper](https://doi.org/10.1016/j.egyai.2026.100867)] [[code](https://github.com/OberMarco/Energy_Benchmark_TSFM_pub)]
+- [2026/04] **FETS Benchmark: Foundation Models Enable Scalable and Generalizable Energy Time Series Forecasting**. [[paper](https://doi.org/10.1016/j.egyai.2026.100867)] [[code](https://github.com/OberMarco/Energy_Benchmark_TSFM_pub)] [[resource](https://zenodo.org/records/21295408)]
 
 - [2025/10] **Liander 2024**. [[resource](https://huggingface.co/datasets/OpenSTEF/liander2024-energy-forecasting-benchmark)]
 
 ### General Forecasting Benchmarks
 
-- [2026/08]**LiveHouse-TS: An Open‑world Living Benchmark for Time Series Foundation Models**[[paper](https://arxiv.org/abs/2608.17299)] [[code](https://huggingface.co/spaces/CityMindDev/LiveHouse‑TS)]
+- [2026/08]**LiveHouse-TS: An Open‑world Living Benchmark for Time Series Foundation Models**[[paper](https://arxiv.org/abs/2608.17299)] [[resource](https://huggingface.co/spaces/CityMindDev/LiveHouse‑TS)]
 
-- [2026/03] **QuitoBench: A High-Quality Open Time Series Forecasting Benchmark**. [[paper](https://arxiv.org/abs/2603.26017)] [[code](https://github.com/alipay/quito)] [[resource](https://hq-bench.github.io/quito/)]
+- [2026/03] **QuitoBench: A High-Quality Open Time Series Forecasting Benchmark**. [[paper](https://arxiv.org/abs/2603.26017)] [[code](https://github.com/alipay/quito)] [[resource](https://huggingface.co/datasets/hq-bench/quitobench)] 
 
 - [2026/03] **Impermanent: A Live Benchmark for Temporal Generalization in Time Series Forecasting**. [[paper](https://arxiv.org/abs/2603.08707)] [[code](https://github.com/TimeCopilot/impermanent)] [[resource](https://impermanent.timecopilot.dev/)]
 
-- [2025/12] **TS-Arena -- A Live Forecast Pre-Registration Platform**. [[paper](https://arxiv.org/abs/2512.20761)] [[code](https://github.com/DAG-UPB/ts-arena)]
+- [2025/12] **TS-Arena -- A Live Forecast Pre-Registration Platform**. [[paper](https://arxiv.org/abs/2512.20761)] [[code](https://github.com/DAG-UPB/ts-arena)] [[resource](https://huggingface.co/ts-arena)] 
 
-- [2025/09] **fev-bench: A Realistic Benchmark for Time Series Forecasting**. [[paper](https://arxiv.org/html/2509.26468v5)] [[code](https://github.com/autogluon/fev)]
+- [2025/09] **fev-bench: A Realistic Benchmark for Time Series Forecasting**. [[paper](https://arxiv.org/html/2509.26468v5)] [[code](https://github.com/autogluon/fev)] [[resource](https://huggingface.co/datasets/autogluon/fev_datasets)] 
 
-- [2024/10] **TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting**[[paper](https://arxiv.org/abs/2410.11802)] [[code](https://github.com/decisionintelligence/TSFM-Bench)]
+- [2024/10] **TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting**[[paper](https://arxiv.org/abs/2410.11802)] [[code](https://github.com/decisionintelligence/TSFM-Bench)] [[resource](https://drive.google.com/file/d/1ZrDotV98JWCSfMaQ94XXd6vh0g27GIrB/view)]
 
-- [2024/10] **GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation**.  [[paper](https://arxiv.org/html/2410.10393v2)] [[code](https://github.com/SalesforceAIResearch/gift-eval)]
+- [2024/10] **GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation**.  [[paper](https://arxiv.org/html/2410.10393v2)] [[code](https://github.com/SalesforceAIResearch/gift-eval)] [[resource](https://huggingface.co/spaces/Salesforce/GIFT-Eval)] 
+
 
 
 ### Energy Agent Benchmarks
@@ -231,6 +230,8 @@
 - [2026/10] **ENTSO-E Observatory**. [[resource](https://huggingface.co/datasets/hsilvosa/entsoe-observatory)]
 
 - [2026/08] **OMIE Electricity**. [[resource](https://huggingface.co/datasets/hsilvosa/omie-electricity)]
+
+- [2026/06] **India Solar Benchmark**. [[resource](https://huggingface.co/datasets/Narendersingh007/india-solar-benchmark-dataset)]
 
 - [2020/10]**open-power-system-data** [[resource](https://data.open-power-system-data.org/time_series/)]
 
@@ -303,7 +304,7 @@
 
 - [2026/03] **A Foundation Model for Instruction-Conditioned In-Context Time Series Tasks**. [[paper](https://arxiv.org/abs/2603.22586)] [[code](https://github.com/anishsaha12/iAmTime)] [[model](https://huggingface.co/anishsaha/iAmTime-base-forecast)]
 
-- [2026/03] **Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling**. [[paper](https://arxiv.org/abs/2603.04791)] [[code&model](https://huggingface.co/bytedance-research/Timer-S1/tree/main)]
+- [2026/03] **Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling**. [[paper](https://arxiv.org/abs/2603.04791)] [[code](https://huggingface.co/bytedance-research/Timer-S1/tree/main)]
 
 - [2025/11] **Moirai 2.0: When Less Is More for Time Series Forecasting**. [[paper](https://arxiv.org/abs/2511.11698)] [[code](https://github.com/SalesforceAIResearch/uni2ts)]
 
@@ -327,7 +328,7 @@
 
 - [2025/02] **Sundial: A Family of Highly Capable Time Series Foundation Models**. [[paper](https://arxiv.org/abs/2502.00816)] [[code](https://github.com/thuml/Sundial)]
 
-- [2024/10] **Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts**. [[paper](https://raw.githubusercontent.com/mlresearch/v267/main/assets/liu25an/liu25an.pdf)] [[code](https://github.com/SalesforceAIResearch/uni2ts)]
+- [2024/10] **Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts**. [[paper](https://arxiv.org/abs/2410.10469)] [[code](https://github.com/SalesforceAIResearch/uni2ts)]
   
 
 - [2024/10] **Mamba4Cast: Efficient Zero-Shot Time Series Forecasting with State Space Models**. [[paper](https://arxiv.org/abs/2410.09385)] [[code](https://github.com/automl/Mamba4Cast)]
