@@ -270,6 +270,8 @@
 
 ### General-Purpose Pretrained Time Series Models
 
+- [2026/12] **Introducing Chronos-3: Steering forecasts with natural language** [[official](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language)] [[code](https://github.com/amazon-science/chronos-forecasting)] [[chronos-3-tiny](https://huggingface.co/amazon/chronos-3-tiny)]  [[chronos-3-mini](https://huggingface.co/amazon/chronos-3-mini)] [[chronos-3-small](https://huggingface.co/amazon/chronos-3-small)] [[chronos-3-base](https://huggingface.co/amazon/chronos-3-base)] [[chronos-3-large](https://huggingface.co/amazon/chronos-3-large)]
+
 - [2026/11] **Cisco Time Series Model 1.5 (CTSM 1.5)**. [[code](https://github.com/splunk/cisco-time-series-model)] [[model](https://huggingface.co/cisco-ai/cisco-time-series-model-1.5)]  [[original technical report (2025)](https://arxiv.org/abs/2511.19841)]
   
 - [2026/11] **Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer**. [[paper](https://arxiv.org/abs/2611.38847)] [[code](https://github.com/Tafsut-FM/tafsut)] [[model](https://huggingface.co/collections/Tafsut-FM/tafsut)]
