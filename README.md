@@ -8,7 +8,7 @@ A curated list of papers on **Time Series Foundation Models**
   - [Measurements](#measurements)
   - [Benchmarks and Datasets](#benchmarks-and-datasets)
   - [Foundation Models and Methods for Time Series](#foundation-models-and-methods-for-time-series)
-
+- [Contributing](#-contributing)
 
 
 
@@ -295,6 +295,15 @@ A curated list of papers on **Time Series Foundation Models**
 - [2026/05] **TabPFN-3: Technical Report**. [[paper](https://arxiv.org/abs/2605.13986)] [[code](https://github.com/PriorLabs/tabpfn-time-series)]
 
 - [2025/01] **From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting**. [[paper](https://arxiv.org/abs/2501.02945)] [[code](https://github.com/PriorLabs/tabpfn-time-series)]
+
+
+## 👋 Contributing
+
+Pull requests are welcome. Please follow the format:
+
+- `[YYYY/MM] Full paper title. [[paper](URL)]`
+
+If the paper has code, data, project pages, or benchmark resources, feel free to add them after the paper link.
 
 
  
