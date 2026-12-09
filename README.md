@@ -1,3 +1,16 @@
+# Awesome-Time-Series-Foundation-Models
+A curated list of papers on **Awesome-Time-Series-Foundation-Models**
+
+## 💡Introduction
+
+- [Paper list](#-paper-list)
+  - [Surveys and Position Papers](#surveys-and-position-papers)
+  - [Measurements](#measurements)
+  - [Benchmarks & Datasets](#benchmarks-&-datasets)
+  - [Foundation Models and Methods for Time Series](#foundation-models-and-methods-for-time-series)
+
+
+
 
 
 
