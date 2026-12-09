@@ -75,7 +75,7 @@ A curated list of papers on **Awesome-Time-Series-Foundation-Models**
 
 
 
-## Benchmarks & Datasets
+## Benchmarks and Datasets
 
 ### Energy Forecasting Benchmarks
 
