@@ -14,7 +14,7 @@ A curated list of papers on **Awesome-Time-Series-Foundation-Models**
 
 
 
-# Paper Lists
+# Paper List
 
 ## Surveys and Position Papers
 
