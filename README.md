@@ -1,5 +1,5 @@
 # Awesome-Time-Series-Foundation-Models
-A curated list of papers on **Awesome-Time-Series-Foundation-Models**
+A curated list of papers on **Time Series Foundation Models**
 
 ## 💡Introduction
 
