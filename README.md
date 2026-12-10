@@ -261,6 +261,8 @@ A curated list of papers on **Time Series Foundation Models**
 
 ### Energy-Specific Pretrained Time Series Models
 
+- [2026/12] **VOLT: A Foundation Model for Universal Time-Series Forecasting of Power Systems** [[paper](https://arxiv.org/pdf/2612.10678)]
+
 - [2026/07] **DeepWind: A foundation model for zero-shot wind power forecasting**. [[paper](https://www.sciencedirect.com/science/article/pii/S0360544226019006)] [[code](https://github.com/Hexian-2001/DeepWind)]
 
 - [2025/08] **PriceFM: Foundation Model for Probabilistic Electricity Price Forecasting**. [[paper](https://arxiv.org/abs/2508.04875)] [[code](https://github.com/runyao-yu/PriceFM)]
