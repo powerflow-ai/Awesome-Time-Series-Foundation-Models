@@ -18,13 +18,23 @@ A curated list of papers on **Time Series Foundation Models**
 
 ## Surveys and Position Papers
 
-### Energy-Focused 
 
-- [2026/11] **Time-series foundation models for energy infrastructure: Evidence and requirements for digital-twin-grade integration**. [[paper](https://doi.org/10.1016/j.egyai.2026.100959)]
-
-- [2026/01] **Foundation models for clean energy forecasting: A comprehensive review**. [[paper](https://doi.org/10.1016/j.rser.2025.116452)]
 
 ### General
+
+- [2026/11] **Controversies in Zero-Shot Forecasting with Time Series Foundation Models and a Three-Layer Framework for Trustworthy Evaluation**. [[paper](https://doi.org/10.70267/cai.v3n6.0120)]
+
+- [2026/10] **Time Series Forecasting Benchmarks Need Scenario-Grounded Stress Testing**. [[paper](https://arxiv.org/abs/2610.02608)]
+
+- [2026/09] **Tracing the Evidence Behind Zero-Shot Time-Series Forecasting: A Source-First Taxonomy and Audit Framework**. [[paper](https://arxiv.org/abs/2609.21425)]
+
+- [2026/09] **Beyond Point Forecasts: A Survey on Probabilistic Forecasting for Time Series and Spatiotemporal Data**. [[paper](https://arxiv.org/abs/2609.13345)]
+
+- [2026/07] **A Survey of Post-Training in Time Series Foundation Models**. [[paper](https://arxiv.org/abs/2607.20002v4)]
+
+- [2026/07] **Position: Time-Series Foundation Models Require Explicit Domain-Level Benchmarks**. [[paper](https://proceedings.mlr.press/v306/syed26a.html)] [[report](https://shuvo14051.github.io/icml-2026-position-paper/)]
+
+- [2026/01] **From Pre-training to Post-training: A Survey on Time Series Foundation Models**. [[paper](https://doi.org/10.36227/techrxiv.176978429.90235801/v2)] [[code](https://github.com/ZLiu21/awesome-tsfms-from-pre-training-to-post-training)]
 
 - [2025/10]**Rethinking Evaluation in the Era of Time Series Foundation Models: (Un)known Information Leakage Challenges**[[paper](https://arxiv.org/abs/2510.13654)]
 
@@ -36,9 +46,24 @@ A curated list of papers on **Time Series Foundation Models**
 
 - [2024/02] **Position: What Can Large Language Models Tell Us about Time Series Analysis**. [[paper](https://proceedings.mlr.press/v235/jin24i.html)]
 
+### Energy-Focused 
+
+- [2026/11] **Time-series foundation models for energy infrastructure: Evidence and requirements for digital-twin-grade integration**. [[paper](https://doi.org/10.1016/j.egyai.2026.100959)]
+
+- [2026/01] **Foundation models for clean energy forecasting: A comprehensive review**. [[paper](https://doi.org/10.1016/j.rser.2025.116452)]
+
 
 
 ## Measurements
+
+### General 
+
+- [2026/11]**CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty**[[paper](https://arxiv.org/abs/2611.33732)] [[report](https://www.amazon.science/publications/covnovbench-a-benchmark-for-evaluating-time-series-foundation-models-under-covariate-novelty)]
+
+- [2026/11]**What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models**[[paper](https://arxiv.org/abs/2611.31619)] [[code](https://github.com/therealram18/vernier)]
+
+- [2026/05]**Does Synthetic Data Help? Empirical Evidence from Deep Learning Time Series Forecasters**[[paper](https://arxiv.org/abs/2605.06032)] [[code](https://github.com/hugoiscracked/synthetic-ts/tree/main)]
+
 
 ### Energy 
 
@@ -64,30 +89,14 @@ A curated list of papers on **Time Series Foundation Models**
 
 - [2024/10] **Benchmarking Time Series Foundation Models for Short-Term Household Electricity Load Forecasting**. [[paper](https://arxiv.org/html/2410.09487v3)] [[code](https://github.com/mmcux/benchmarking_tsfm_household_load_forecasting)]
 
-### General 
 
-- [2026/11]**CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty**[[paper](https://arxiv.org/abs/2611.33732)] [[report](https://www.amazon.science/publications/covnovbench-a-benchmark-for-evaluating-time-series-foundation-models-under-covariate-novelty)]
-
-- [2026/11]**What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models**[[paper](https://arxiv.org/abs/2611.31619)] [[code](https://github.com/therealram18/vernier)]
-
-- [2026/05]**Does Synthetic Data Help? Empirical Evidence from Deep Learning Time Series Forecasters**[[paper](https://arxiv.org/abs/2605.06032)] [[code](https://github.com/hugoiscracked/synthetic-ts/tree/main)]
 
 
 
 
 ## Benchmarks and Datasets
 
-### Energy Forecasting Benchmarks
 
-- [2026/11] **EnergyBench: a live, gate-aligned benchmark of day-ahead forecasts for European power markets**. [[paper](https://arxiv.org/abs/2611.07784)] [[code](https://github.com/ujohn33/foretec-energy-bench)] [[resource](https://huggingface.co/datasets/ujohn33/foretec-energy-bench)]
-
-- [2026/08] **A survey and benchmark for household electricity forecasting: From statistical to foundation models**. [[paper](https://research.tue.nl/p/en/research-outputs/a-survey-and-benchmark-for-household-electricity-forecasting-from)] [[code](https://github.com/dcdube/Forecast-Models-Evaluation)] [[resource](https://github.com/dcdube/Forecast-Models-Evaluation#datasets)]
-
-- [2026/06] **Energy Scenario Evaluation Dataset and Benchmark (Energy-EVA)**. [[code](https://github.com/antgroup/Energy-EVA)] [[resource](https://github.com/antgroup/Energy-EVA#dataset-description)] 
-
-- [2026/04] **FETS Benchmark: Foundation Models Enable Scalable and Generalizable Energy Time Series Forecasting**. [[paper](https://doi.org/10.1016/j.egyai.2026.100867)] [[code](https://github.com/OberMarco/Energy_Benchmark_TSFM_pub)] [[resource](https://zenodo.org/records/21295408)]
-
-- [2025/10] **Liander 2024**. [[resource](https://huggingface.co/datasets/OpenSTEF/liander2024-energy-forecasting-benchmark)]
 
 ### General Forecasting Benchmarks
 
@@ -105,7 +114,17 @@ A curated list of papers on **Time Series Foundation Models**
 
 - [2024/10] **GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation**.  [[paper](https://arxiv.org/html/2410.10393v2)] [[code](https://github.com/SalesforceAIResearch/gift-eval)] [[resource](https://huggingface.co/datasets/Salesforce/GiftEval)] 
 
+### Energy Forecasting Benchmarks
 
+- [2026/11] **EnergyBench: a live, gate-aligned benchmark of day-ahead forecasts for European power markets**. [[paper](https://arxiv.org/abs/2611.07784)] [[code](https://github.com/ujohn33/foretec-energy-bench)] [[resource](https://huggingface.co/datasets/ujohn33/foretec-energy-bench)]
+
+- [2026/08] **A survey and benchmark for household electricity forecasting: From statistical to foundation models**. [[paper](https://research.tue.nl/p/en/research-outputs/a-survey-and-benchmark-for-household-electricity-forecasting-from)] [[code](https://github.com/dcdube/Forecast-Models-Evaluation)] [[resource](https://github.com/dcdube/Forecast-Models-Evaluation#datasets)]
+
+- [2026/06] **Energy Scenario Evaluation Dataset and Benchmark (Energy-EVA)**. [[code](https://github.com/antgroup/Energy-EVA)] [[resource](https://github.com/antgroup/Energy-EVA#dataset-description)] 
+
+- [2026/04] **FETS Benchmark: Foundation Models Enable Scalable and Generalizable Energy Time Series Forecasting**. [[paper](https://doi.org/10.1016/j.egyai.2026.100867)] [[code](https://github.com/OberMarco/Energy_Benchmark_TSFM_pub)] [[resource](https://zenodo.org/records/21295408)]
+
+- [2025/10] **Liander 2024**. [[resource](https://huggingface.co/datasets/OpenSTEF/liander2024-energy-forecasting-benchmark)]
 
 ### Energy Agent Benchmarks
 
@@ -117,15 +136,7 @@ A curated list of papers on **Time Series Foundation Models**
 
 
 
-### Energy Datasets
 
-- [2026/10] **ENTSO-E Observatory**. [[resource](https://huggingface.co/datasets/hsilvosa/entsoe-observatory)]
-
-- [2026/08] **OMIE Electricity**. [[resource](https://huggingface.co/datasets/hsilvosa/omie-electricity)]
-
-- [2026/06] **India Solar Benchmark**. [[resource](https://huggingface.co/datasets/Narendersingh007/india-solar-benchmark-dataset)]
-
-- [2020/10]**open-power-system-data** [[resource](https://data.open-power-system-data.org/time_series/)]
 
 
 
@@ -149,6 +160,16 @@ A curated list of papers on **Time Series Foundation Models**
 
 - [2024/03] **Time Series PILE / forecasting**. [[resource](https://huggingface.co/datasets/AutonLab/Timeseries-PILE/tree/main/forecasting)]
 
+
+### Energy Datasets
+
+- [2026/10] **ENTSO-E Observatory**. [[resource](https://huggingface.co/datasets/hsilvosa/entsoe-observatory)]
+
+- [2026/08] **OMIE Electricity**. [[resource](https://huggingface.co/datasets/hsilvosa/omie-electricity)]
+
+- [2026/06] **India Solar Benchmark**. [[resource](https://huggingface.co/datasets/Narendersingh007/india-solar-benchmark-dataset)]
+
+- [2020/10]**open-power-system-data** [[resource](https://data.open-power-system-data.org/time_series/)]
 
 ## Foundation Models and Methods for Time Series
 
