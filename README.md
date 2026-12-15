@@ -295,6 +295,8 @@ A curated list of papers on **Time Series Foundation Models**
 
 ### Applications and Adaptation Methods for Pretrained Models
 
+- [2026/12] **Axiomorph-Chronos2-v1**. [[model](https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-v1)] [[base model](https://huggingface.co/amazon/chronos-2)]
+
 - [2026/09] **EXAONE Demand 1.0: A Time Series Foundation Model for Demand Forecasting**. [[paper](https://arxiv.org/abs/2609.30880)] [[code](https://github.com/LGAI-Research/EXAONE-Forecast)] [[model](https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Demand-1.0)]
 
 - [2026/09] **SCE-Adapt: A time-series foundation model adaptation method for NWP wind speed bias correction under limited paired samples**. [[paper](https://www.sciencedirect.com/science/article/abs/pii/S2213138826005527)]
